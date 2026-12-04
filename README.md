@@ -4,6 +4,7 @@
 
 - Windows 选择 x64 或 ARM64 的 MSI。
 - macOS 使用通用 DMG。
+- Android 8.0 或更新版本下载 APK。
 - Debian / Ubuntu 选择 DEB。Fedora 选择 RPM。
 - Chrome / Edge 和 Firefox 扩展在 GitHub Release 中分别提供。
 
