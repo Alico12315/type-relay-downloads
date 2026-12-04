@@ -4,7 +4,7 @@
 
 - Windows 选择 x64 或 ARM64 的 MSI。
 - macOS 使用通用 DMG。
-- Android 8.0 或更新版本下载 APK。
+- Android 8.0 或更新版本请下载 [TypeRelay Android v2.3.1 APK](https://github.com/Alico12315/type-relay-downloads/releases/download/v2.3.1/TypeRelay-Android-v2.3.1.apk)。
 - Debian / Ubuntu 选择 DEB。Fedora 选择 RPM。
 - Chrome / Edge 和 Firefox 扩展在 GitHub Release 中分别提供。
 
